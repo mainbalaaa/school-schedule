@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Расписание уроков и каникул</title>
+    <title>Р Р°СЃРїРёСЃР°РЅРёРµ СѓСЂРѕРєРѕРІ Рё РєР°РЅРёРєСѓР»</title>
     <style>
-        /* Базовые переменные и тёмная эстетика мобильного дневника */
+        /* Р‘Р°Р·РѕРІС‹Рµ РїРµСЂРµРјРµРЅРЅС‹Рµ Рё С‚С‘РјРЅР°СЏ СЌСЃС‚РµС‚РёРєР° РјРѕР±РёР»СЊРЅРѕРіРѕ РґРЅРµРІРЅРёРєР° */
         :root {
             --bg-body: #090A0C;
             --bg-widget: #000000;
@@ -50,7 +50,7 @@
             line-height: 1.4;
         }
 
-        /* Основной контейнер виджета */
+        /* РћСЃРЅРѕРІРЅРѕР№ РєРѕРЅС‚РµР№РЅРµСЂ РІРёРґР¶РµС‚Р° */
         .widget-shell {
             width: 100%;
             max-width: 460px;
@@ -66,7 +66,7 @@
             max-width: 720px;
         }
 
-        /* Шапка */
+        /* РЁР°РїРєР° */
         .widget-header {
             padding: 18px 18px 12px;
             display: flex;
@@ -146,7 +146,7 @@
             color: #FFFFFF;
         }
 
-        /* Переключатель режимов (День / Неделя / Каникулы) */
+        /* РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ СЂРµР¶РёРјРѕРІ (Р”РµРЅСЊ / РќРµРґРµР»СЏ / РљР°РЅРёРєСѓР»С‹) */
         .mode-switcher-wrap {
             padding: 0 18px 12px;
         }
@@ -182,7 +182,7 @@
             box-shadow: 0 2px 8px rgba(43, 127, 255, 0.35);
         }
 
-        /* Живой статус-бар звонков и каникул */
+        /* Р–РёРІРѕР№ СЃС‚Р°С‚СѓСЃ-Р±Р°СЂ Р·РІРѕРЅРєРѕРІ Рё РєР°РЅРёРєСѓР» */
         .status-section {
             padding: 0 18px 14px;
         }
@@ -291,7 +291,7 @@
             transition: width 0.6s linear;
         }
 
-        /* Панель выбора недели и дней */
+        /* РџР°РЅРµР»СЊ РІС‹Р±РѕСЂР° РЅРµРґРµР»Рё Рё РґРЅРµР№ */
         .calendar-section {
             padding: 0 18px 12px;
         }
@@ -339,7 +339,7 @@
             color: var(--accent-blue);
         }
 
-        /* Ряд 6 кружков дней недели (ПН–СБ) */
+        /* Р СЏРґ 6 РєСЂСѓР¶РєРѕРІ РґРЅРµР№ РЅРµРґРµР»Рё (РџРќвЂ“РЎР‘) */
         .days-grid {
             display: grid;
             grid-template-columns: repeat(6, 1fr);
@@ -416,7 +416,7 @@
             height: 13px;
         }
 
-        /* Баннер каникул внутри дня */
+        /* Р‘Р°РЅРЅРµСЂ РєР°РЅРёРєСѓР» РІРЅСѓС‚СЂРё РґРЅСЏ */
         .vacation-alert-banner {
             margin: 0 18px 12px;
             padding: 14px;
@@ -439,7 +439,7 @@
             color: #D1FAE5;
         }
 
-        /* Основной контент (карточки уроков / неделя / каникулы) */
+        /* РћСЃРЅРѕРІРЅРѕР№ РєРѕРЅС‚РµРЅС‚ (РєР°СЂС‚РѕС‡РєРё СѓСЂРѕРєРѕРІ / РЅРµРґРµР»СЏ / РєР°РЅРёРєСѓР»С‹) */
         .content-area {
             padding: 4px 18px 18px;
             display: flex;
@@ -447,7 +447,7 @@
             gap: 10px;
         }
 
-        /* Карточка урока как на скриншотах */
+        /* РљР°СЂС‚РѕС‡РєР° СѓСЂРѕРєР° РєР°Рє РЅР° СЃРєСЂРёРЅС€РѕС‚Р°С… */
         .lesson-card {
             background: var(--bg-card);
             border: 1px solid transparent;
@@ -553,7 +553,7 @@
             text-overflow: ellipsis;
         }
 
-        /* Пилюля ДЗ справа */
+        /* РџРёР»СЋР»СЏ Р”Р— СЃРїСЂР°РІР° */
         .hw-pill {
             border: 1px solid rgba(255, 255, 255, 0.06);
             background: #262930;
@@ -584,7 +584,7 @@
             opacity: 1;
         }
 
-        /* Карточки дней в режиме "Неделя" */
+        /* РљР°СЂС‚РѕС‡РєРё РґРЅРµР№ РІ СЂРµР¶РёРјРµ "РќРµРґРµР»СЏ" */
         .week-day-group {
             background: rgba(24, 25, 27, 0.55);
             border: 1px solid var(--border-subtle);
@@ -609,7 +609,7 @@
             gap: 8px;
         }
 
-        /* Карточки каникул */
+        /* РљР°СЂС‚РѕС‡РєРё РєР°РЅРёРєСѓР» */
         .vacation-card {
             background: var(--bg-card);
             border: 1px solid var(--border-subtle);
@@ -676,7 +676,7 @@
             color: var(--text-secondary);
         }
 
-        /* Пустое состояние и кнопки действий */
+        /* РџСѓСЃС‚РѕРµ СЃРѕСЃС‚РѕСЏРЅРёРµ Рё РєРЅРѕРїРєРё РґРµР№СЃС‚РІРёР№ */
         .empty-state {
             background: rgba(24, 25, 27, 0.5);
             border: 1px dashed var(--border-subtle);
@@ -769,7 +769,7 @@
             border-color: var(--accent-blue);
         }
 
-        /* Подвал виджета со сбросом в 2 клика */
+        /* РџРѕРґРІР°Р» РІРёРґР¶РµС‚Р° СЃРѕ СЃР±СЂРѕСЃРѕРј РІ 2 РєР»РёРєР° */
         .widget-footer {
             padding: 12px 18px;
             border-top: 1px solid var(--border-subtle);
@@ -804,7 +804,7 @@
             color: #FFFFFF;
         }
 
-        /* Модальные окна */
+        /* РњРѕРґР°Р»СЊРЅС‹Рµ РѕРєРЅР° */
         .modal-backdrop {
             position: fixed;
             inset: 0;
@@ -942,7 +942,7 @@
             margin-left: auto;
         }
 
-        /* Всплывающее уведомление */
+        /* Р’СЃРїР»С‹РІР°СЋС‰РµРµ СѓРІРµРґРѕРјР»РµРЅРёРµ */
         .toast {
             position: fixed;
             bottom: 20px;
@@ -976,7 +976,7 @@
 <body>
 
     <main id="widgetShell" class="widget-shell">
-        <!-- Верхняя шапка -->
+        <!-- Р’РµСЂС…РЅСЏСЏ С€Р°РїРєР° -->
         <header class="widget-header">
             <div class="header-title-group">
                 <div class="header-icon" aria-hidden="true">
@@ -988,42 +988,42 @@
                     </svg>
                 </div>
                 <div class="header-titles">
-                    <h1>Расписание</h1>
-                    <p id="liveDateTimeText">Определение даты...</p>
+                    <h1>Р Р°СЃРїРёСЃР°РЅРёРµ</h1>
+                    <p id="liveDateTimeText">РћРїСЂРµРґРµР»РµРЅРёРµ РґР°С‚С‹...</p>
                 </div>
             </div>
 
             <div class="header-actions">
-                <button id="btnGoToday" class="btn-icon hidden" type="button" title="Вернуться к сегодняшнему дню">
-                    Сегодня
+                <button id="btnGoToday" class="btn-icon hidden" type="button" title="Р’РµСЂРЅСѓС‚СЊСЃСЏ Рє СЃРµРіРѕРґРЅСЏС€РЅРµРјСѓ РґРЅСЋ">
+                    РЎРµРіРѕРґРЅСЏ
                 </button>
             </div>
         </header>
 
-        <!-- Переключатель вкладок: День / Неделя / Каникулы -->
+        <!-- РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ РІРєР»Р°РґРѕРє: Р”РµРЅСЊ / РќРµРґРµР»СЏ / РљР°РЅРёРєСѓР»С‹ -->
         <div class="mode-switcher-wrap">
             <div class="mode-switcher" role="tablist">
-                <button type="button" class="mode-tab active" data-view="day" role="tab">День</button>
-                <button type="button" class="mode-tab" data-view="week" role="tab">Неделя</button>
-                <button type="button" class="mode-tab" data-view="vacations" role="tab">Каникулы</button>
+                <button type="button" class="mode-tab active" data-view="day" role="tab">Р”РµРЅСЊ</button>
+                <button type="button" class="mode-tab" data-view="week" role="tab">РќРµРґРµР»СЏ</button>
+                <button type="button" class="mode-tab" data-view="vacations" role="tab">РљР°РЅРёРєСѓР»С‹</button>
             </div>
         </div>
 
-        <!-- Живой статус-бар звонков и уроков -->
+        <!-- Р–РёРІРѕР№ СЃС‚Р°С‚СѓСЃ-Р±Р°СЂ Р·РІРѕРЅРєРѕРІ Рё СѓСЂРѕРєРѕРІ -->
         <section class="status-section">
             <div class="status-card">
                 <div class="status-top">
                     <div class="status-info">
                         <div class="status-badge" id="statusBadge" style="color: var(--accent-blue);">
                             <span class="status-dot" id="statusDot" style="background: var(--accent-blue);"></span>
-                            <span id="statusBadgeText">Статус</span>
+                            <span id="statusBadgeText">РЎС‚Р°С‚СѓСЃ</span>
                         </div>
-                        <div class="status-title" id="statusTitle">Загрузка расписания...</div>
-                        <div class="status-subtitle" id="statusSubtitle">Синхронизация времени</div>
+                        <div class="status-title" id="statusTitle">Р—Р°РіСЂСѓР·РєР° СЂР°СЃРїРёСЃР°РЅРёСЏ...</div>
+                        <div class="status-subtitle" id="statusSubtitle">РЎРёРЅС…СЂРѕРЅРёР·Р°С†РёСЏ РІСЂРµРјРµРЅРё</div>
                     </div>
                     <div class="status-timer-box">
                         <div class="status-timer" id="statusTimer">--:--</div>
-                        <div class="status-timer-caption" id="statusTimerCaption">таймер</div>
+                        <div class="status-timer-caption" id="statusTimerCaption">С‚Р°Р№РјРµСЂ</div>
                     </div>
                 </div>
                 <div class="progress-track hidden" id="statusProgressTrack">
@@ -1032,68 +1032,68 @@
             </div>
         </section>
 
-        <!-- Календарь недели (скрывается во вкладке Каникулы) -->
+        <!-- РљР°Р»РµРЅРґР°СЂСЊ РЅРµРґРµР»Рё (СЃРєСЂС‹РІР°РµС‚СЃСЏ РІРѕ РІРєР»Р°РґРєРµ РљР°РЅРёРєСѓР»С‹) -->
         <section class="calendar-section" id="calendarSection">
             <div class="week-nav-bar">
-                <span class="week-range-label" id="weekRangeLabel">Текущая неделя</span>
+                <span class="week-range-label" id="weekRangeLabel">РўРµРєСѓС‰Р°СЏ РЅРµРґРµР»СЏ</span>
                 <div class="week-switch-controls">
-                    <button type="button" class="week-pill-btn active" id="btnThisWeek" data-offset="0">Эта неделя</button>
-                    <button type="button" class="week-pill-btn" id="btnNextWeek" data-offset="1">След. неделя ›</button>
+                    <button type="button" class="week-pill-btn active" id="btnThisWeek" data-offset="0">Р­С‚Р° РЅРµРґРµР»СЏ</button>
+                    <button type="button" class="week-pill-btn" id="btnNextWeek" data-offset="1">РЎР»РµРґ. РЅРµРґРµР»СЏ вЂє</button>
                 </div>
             </div>
             <div class="days-grid" id="daysGrid">
-                <!-- 6 кружков дней недели (ПН-СБ) генерируются через JS -->
+                <!-- 6 РєСЂСѓР¶РєРѕРІ РґРЅРµР№ РЅРµРґРµР»Рё (РџРќ-РЎР‘) РіРµРЅРµСЂРёСЂСѓСЋС‚СЃСЏ С‡РµСЂРµР· JS -->
             </div>
         </section>
 
-        <!-- Плашка если выбранный день попадает на каникулы -->
+        <!-- РџР»Р°С€РєР° РµСЃР»Рё РІС‹Р±СЂР°РЅРЅС‹Р№ РґРµРЅСЊ РїРѕРїР°РґР°РµС‚ РЅР° РєР°РЅРёРєСѓР»С‹ -->
         <div class="vacation-alert-banner hidden" id="vacationDayBanner">
             <div>
-                <div class="vacation-alert-title" id="vacationBannerTitle">Сейчас каникулы!</div>
-                <div class="vacation-alert-desc" id="vacationBannerDesc">Уроков в этот день нет.</div>
+                <div class="vacation-alert-title" id="vacationBannerTitle">РЎРµР№С‡Р°СЃ РєР°РЅРёРєСѓР»С‹!</div>
+                <div class="vacation-alert-desc" id="vacationBannerDesc">РЈСЂРѕРєРѕРІ РІ СЌС‚РѕС‚ РґРµРЅСЊ РЅРµС‚.</div>
             </div>
             <div>
                 <button type="button" class="btn-secondary" id="btnToggleShowLessonsOnVacation" style="font-size: 12px; padding: 6px 12px;">
-                    Посмотреть уроки всё равно
+                    РџРѕСЃРјРѕС‚СЂРµС‚СЊ СѓСЂРѕРєРё РІСЃС‘ СЂР°РІРЅРѕ
                 </button>
             </div>
         </div>
 
-        <!-- Основная область списка (уроки / неделя / каникулы) -->
+        <!-- РћСЃРЅРѕРІРЅР°СЏ РѕР±Р»Р°СЃС‚СЊ СЃРїРёСЃРєР° (СѓСЂРѕРєРё / РЅРµРґРµР»СЏ / РєР°РЅРёРєСѓР»С‹) -->
         <section class="content-area" id="mainContentArea">
-            <!-- Рендерится через JS -->
+            <!-- Р РµРЅРґРµСЂРёС‚СЃСЏ С‡РµСЂРµР· JS -->
         </section>
 
-        <!-- Подвал виджета -->
+        <!-- РџРѕРґРІР°Р» РІРёРґР¶РµС‚Р° -->
         <footer class="widget-footer">
-            <span id="footerStatsText">Готово к работе</span>
-            <button type="button" class="btn-reset-link" id="btnResetAll">Сбросить всё</button>
+            <span id="footerStatsText">Р“РѕС‚РѕРІРѕ Рє СЂР°Р±РѕС‚Рµ</span>
+            <button type="button" class="btn-reset-link" id="btnResetAll">РЎР±СЂРѕСЃРёС‚СЊ РІСЃС‘</button>
         </footer>
     </main>
 
-    <!-- Модальное окно редактирования / добавления урока -->
+    <!-- РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ СЂРµРґР°РєС‚РёСЂРѕРІР°РЅРёСЏ / РґРѕР±Р°РІР»РµРЅРёСЏ СѓСЂРѕРєР° -->
     <div class="modal-backdrop" id="lessonModal" role="dialog" aria-modal="true">
         <div class="modal-box">
             <div class="modal-header">
-                <h2 id="lessonModalTitle">Редактировать урок</h2>
-                <button type="button" class="modal-close" id="btnCloseLessonModal" aria-label="Закрыть">?</button>
+                <h2 id="lessonModalTitle">Р РµРґР°РєС‚РёСЂРѕРІР°С‚СЊ СѓСЂРѕРє</h2>
+                <button type="button" class="modal-close" id="btnCloseLessonModal" aria-label="Р—Р°РєСЂС‹С‚СЊ">вњ•</button>
             </div>
             <form id="lessonForm">
                 <input type="hidden" id="editDayKey">
                 <input type="hidden" id="editLessonIdx">
 
                 <div class="form-group">
-                    <label class="form-label" for="inputSubject">Название предмета</label>
-                    <input type="text" id="inputSubject" class="form-input" placeholder="Например: Алгебра" required>
+                    <label class="form-label" for="inputSubject">РќР°Р·РІР°РЅРёРµ РїСЂРµРґРјРµС‚Р°</label>
+                    <input type="text" id="inputSubject" class="form-input" placeholder="РќР°РїСЂРёРјРµСЂ: РђР»РіРµР±СЂР°" required>
                 </div>
 
                 <div class="form-row-2 form-group">
                     <div>
-                        <label class="form-label" for="inputStart">Начало урока</label>
+                        <label class="form-label" for="inputStart">РќР°С‡Р°Р»Рѕ СѓСЂРѕРєР°</label>
                         <input type="time" id="inputStart" class="form-input" required>
                     </div>
                     <div>
-                        <label class="form-label" for="inputEnd">Конец урока</label>
+                        <label class="form-label" for="inputEnd">РљРѕРЅРµС† СѓСЂРѕРєР°</label>
                         <input type="time" id="inputEnd" class="form-input" required>
                     </div>
                 </div>
@@ -1101,167 +1101,167 @@
                 <div class="form-group">
                     <label class="checkbox-row">
                         <input type="checkbox" id="inputHasHw">
-                        <span>Есть домашнее задание (пилюля «ДЗ»)</span>
+                        <span>Р•СЃС‚СЊ РґРѕРјР°С€РЅРµРµ Р·Р°РґР°РЅРёРµ (РїРёР»СЋР»СЏ В«Р”Р—В»)</span>
                     </label>
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label" for="inputHwText">Текст домашнего задания (заметка)</label>
-                    <textarea id="inputHwText" class="form-textarea" rows="3" placeholder="Например: § 14, упр. 125–128"></textarea>
+                    <label class="form-label" for="inputHwText">РўРµРєСЃС‚ РґРѕРјР°С€РЅРµРіРѕ Р·Р°РґР°РЅРёСЏ (Р·Р°РјРµС‚РєР°)</label>
+                    <textarea id="inputHwText" class="form-textarea" rows="3" placeholder="РќР°РїСЂРёРјРµСЂ: В§ 14, СѓРїСЂ. 125вЂ“128"></textarea>
                 </div>
 
                 <div class="modal-actions">
-                    <button type="button" class="btn-danger hidden" id="btnDeleteLesson">Удалить</button>
+                    <button type="button" class="btn-danger hidden" id="btnDeleteLesson">РЈРґР°Р»РёС‚СЊ</button>
                     <div class="modal-actions-right">
-                        <button type="button" class="btn-secondary" id="btnCancelLessonModal">Отмена</button>
-                        <button type="submit" class="btn-primary">Сохранить</button>
+                        <button type="button" class="btn-secondary" id="btnCancelLessonModal">РћС‚РјРµРЅР°</button>
+                        <button type="submit" class="btn-primary">РЎРѕС…СЂР°РЅРёС‚СЊ</button>
                     </div>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- Модальное окно редактирования дат каникул -->
+    <!-- РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ СЂРµРґР°РєС‚РёСЂРѕРІР°РЅРёСЏ РґР°С‚ РєР°РЅРёРєСѓР» -->
     <div class="modal-backdrop" id="vacationModal" role="dialog" aria-modal="true">
         <div class="modal-box">
             <div class="modal-header">
-                <h2 id="vacationModalTitle">Настройка каникул</h2>
-                <button type="button" class="modal-close" id="btnCloseVacationModal" aria-label="Закрыть">?</button>
+                <h2 id="vacationModalTitle">РќР°СЃС‚СЂРѕР№РєР° РєР°РЅРёРєСѓР»</h2>
+                <button type="button" class="modal-close" id="btnCloseVacationModal" aria-label="Р—Р°РєСЂС‹С‚СЊ">вњ•</button>
             </div>
             <form id="vacationForm">
                 <input type="hidden" id="editVacationIdx">
 
                 <div class="form-group">
-                    <label class="form-label" for="inputVacName">Название периода</label>
+                    <label class="form-label" for="inputVacName">РќР°Р·РІР°РЅРёРµ РїРµСЂРёРѕРґР°</label>
                     <input type="text" id="inputVacName" class="form-input" required>
                 </div>
 
                 <div class="form-row-2 form-group">
                     <div>
-                        <label class="form-label" for="inputVacStart">Дата начала</label>
+                        <label class="form-label" for="inputVacStart">Р”Р°С‚Р° РЅР°С‡Р°Р»Р°</label>
                         <input type="date" id="inputVacStart" class="form-input" required>
                     </div>
                     <div>
-                        <label class="form-label" for="inputVacEnd">Дата окончания</label>
+                        <label class="form-label" for="inputVacEnd">Р”Р°С‚Р° РѕРєРѕРЅС‡Р°РЅРёСЏ</label>
                         <input type="date" id="inputVacEnd" class="form-input" required>
                     </div>
                 </div>
 
                 <div class="modal-actions">
                     <div class="modal-actions-right">
-                        <button type="button" class="btn-secondary" id="btnCancelVacationModal">Отмена</button>
-                        <button type="submit" class="btn-primary">Сохранить</button>
+                        <button type="button" class="btn-secondary" id="btnCancelVacationModal">РћС‚РјРµРЅР°</button>
+                        <button type="submit" class="btn-primary">РЎРѕС…СЂР°РЅРёС‚СЊ</button>
                     </div>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- Всплывающее уведомление -->
-    <div class="toast" id="toastMsg">Сохранено</div>
+    <!-- Р’СЃРїР»С‹РІР°СЋС‰РµРµ СѓРІРµРґРѕРјР»РµРЅРёРµ -->
+    <div class="toast" id="toastMsg">РЎРѕС…СЂР°РЅРµРЅРѕ</div>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             'use strict';
 
             /* =========================================================================
-               1. БАЗОВЫЕ ДАННЫЕ (ТОЧНОЕ РАСПИСАНИЕ СО СКРИНШОТОВ + КАНИКУЛЫ 2026-2027)
+               1. Р‘РђР—РћР’Р«Р• Р”РђРќРќР«Р• (РўРћР§РќРћР• Р РђРЎРџРРЎРђРќРР• РЎРћ РЎРљР РРќРЁРћРўРћР’ + РљРђРќРРљРЈР›Р« 2026-2027)
                ========================================================================= */
             const STORAGE_KEY = 'school_schedule_widget_stable_v3';
             const DATA_VERSION = 3;
 
             const DAY_KEYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
             const DAY_META = {
-                mon: { short: 'пн', full: 'Понедельник', jsDay: 1 },
-                tue: { short: 'вт', full: 'Вторник', jsDay: 2 },
-                wed: { short: 'ср', full: 'Среда', jsDay: 3 },
-                thu: { short: 'чт', full: 'Четверг', jsDay: 4 },
-                fri: { short: 'пт', full: 'Пятница', jsDay: 5 },
-                sat: { short: 'сб', full: 'Суббота', jsDay: 6 }
+                mon: { short: 'РїРЅ', full: 'РџРѕРЅРµРґРµР»СЊРЅРёРє', jsDay: 1 },
+                tue: { short: 'РІС‚', full: 'Р’С‚РѕСЂРЅРёРє', jsDay: 2 },
+                wed: { short: 'СЃСЂ', full: 'РЎСЂРµРґР°', jsDay: 3 },
+                thu: { short: 'С‡С‚', full: 'Р§РµС‚РІРµСЂРі', jsDay: 4 },
+                fri: { short: 'РїС‚', full: 'РџСЏС‚РЅРёС†Р°', jsDay: 5 },
+                sat: { short: 'СЃР±', full: 'РЎСѓР±Р±РѕС‚Р°', jsDay: 6 }
             };
 
             const DEFAULT_LESSONS = {
                 mon: [
-                    { start: '08:15', end: '09:00', subject: 'Разговоры о важном', hasHw: false, hwText: '' },
-                    { start: '09:15', end: '10:00', subject: 'Англ. яз.', hasHw: true, hwText: '' },
-                    { start: '10:15', end: '11:00', subject: 'ОБЗР', hasHw: true, hwText: '' },
-                    { start: '11:15', end: '12:00', subject: 'Русский язык', hasHw: true, hwText: '' },
-                    { start: '12:15', end: '13:00', subject: 'Литература', hasHw: false, hwText: '' },
-                    { start: '13:15', end: '14:00', subject: 'Информатика', hasHw: true, hwText: '' }
+                    { start: '08:15', end: '09:00', subject: 'Р Р°Р·РіРѕРІРѕСЂС‹ Рѕ РІР°Р¶РЅРѕРј', hasHw: false, hwText: '' },
+                    { start: '09:15', end: '10:00', subject: 'РђРЅРіР». СЏР·.', hasHw: true, hwText: '' },
+                    { start: '10:15', end: '11:00', subject: 'РћР‘Р—Р ', hasHw: true, hwText: '' },
+                    { start: '11:15', end: '12:00', subject: 'Р СѓСЃСЃРєРёР№ СЏР·С‹Рє', hasHw: true, hwText: '' },
+                    { start: '12:15', end: '13:00', subject: 'Р›РёС‚РµСЂР°С‚СѓСЂР°', hasHw: false, hwText: '' },
+                    { start: '13:15', end: '14:00', subject: 'РРЅС„РѕСЂРјР°С‚РёРєР°', hasHw: true, hwText: '' }
                 ],
                 tue: [
-                    { start: '08:15', end: '09:00', subject: 'Химия', hasHw: true, hwText: '' },
-                    { start: '09:15', end: '10:00', subject: 'Физика', hasHw: false, hwText: '' },
-                    { start: '10:15', end: '11:00', subject: 'Обществознание', hasHw: true, hwText: '' },
-                    { start: '11:15', end: '12:00', subject: 'Обществознание', hasHw: false, hwText: '' },
-                    { start: '12:15', end: '13:00', subject: 'Алгебра', hasHw: true, hwText: '' },
-                    { start: '13:15', end: '14:00', subject: 'Алгебра', hasHw: false, hwText: '' },
-                    { start: '14:15', end: '15:00', subject: 'ТВиС', hasHw: false, hwText: '' }
+                    { start: '08:15', end: '09:00', subject: 'РҐРёРјРёСЏ', hasHw: true, hwText: '' },
+                    { start: '09:15', end: '10:00', subject: 'Р¤РёР·РёРєР°', hasHw: false, hwText: '' },
+                    { start: '10:15', end: '11:00', subject: 'РћР±С‰РµСЃС‚РІРѕР·РЅР°РЅРёРµ', hasHw: true, hwText: '' },
+                    { start: '11:15', end: '12:00', subject: 'РћР±С‰РµСЃС‚РІРѕР·РЅР°РЅРёРµ', hasHw: false, hwText: '' },
+                    { start: '12:15', end: '13:00', subject: 'РђР»РіРµР±СЂР°', hasHw: true, hwText: '' },
+                    { start: '13:15', end: '14:00', subject: 'РђР»РіРµР±СЂР°', hasHw: false, hwText: '' },
+                    { start: '14:15', end: '15:00', subject: 'РўР’РёРЎ', hasHw: false, hwText: '' }
                 ],
                 wed: [
-                    { start: '08:15', end: '09:00', subject: 'История', hasHw: false, hwText: '' },
-                    { start: '09:15', end: '10:00', subject: 'История', hasHw: false, hwText: '' },
-                    { start: '10:15', end: '11:00', subject: 'Литература', hasHw: true, hwText: '' },
-                    { start: '11:15', end: '12:00', subject: 'Литература', hasHw: false, hwText: '' },
-                    { start: '12:15', end: '13:00', subject: 'Геометрия', hasHw: false, hwText: '' },
-                    { start: '13:15', end: '14:00', subject: 'Геометрия', hasHw: false, hwText: '' },
-                    { start: '14:15', end: '15:00', subject: 'Англ. яз.', hasHw: false, hwText: '' }
+                    { start: '08:15', end: '09:00', subject: 'РСЃС‚РѕСЂРёСЏ', hasHw: false, hwText: '' },
+                    { start: '09:15', end: '10:00', subject: 'РСЃС‚РѕСЂРёСЏ', hasHw: false, hwText: '' },
+                    { start: '10:15', end: '11:00', subject: 'Р›РёС‚РµСЂР°С‚СѓСЂР°', hasHw: true, hwText: '' },
+                    { start: '11:15', end: '12:00', subject: 'Р›РёС‚РµСЂР°С‚СѓСЂР°', hasHw: false, hwText: '' },
+                    { start: '12:15', end: '13:00', subject: 'Р“РµРѕРјРµС‚СЂРёСЏ', hasHw: false, hwText: '' },
+                    { start: '13:15', end: '14:00', subject: 'Р“РµРѕРјРµС‚СЂРёСЏ', hasHw: false, hwText: '' },
+                    { start: '14:15', end: '15:00', subject: 'РђРЅРіР». СЏР·.', hasHw: false, hwText: '' }
                 ],
                 thu: [
-                    { start: '08:15', end: '09:00', subject: 'Обществознание', hasHw: false, hwText: '' },
-                    { start: '09:15', end: '10:00', subject: 'Обществознание', hasHw: false, hwText: '' },
-                    { start: '10:15', end: '11:00', subject: 'Физкультура', hasHw: false, hwText: '' },
-                    { start: '11:15', end: '12:00', subject: 'Геометрия', hasHw: false, hwText: '' },
-                    { start: '12:15', end: '13:00', subject: 'Биология', hasHw: true, hwText: '' },
-                    { start: '13:15', end: '14:00', subject: 'Физика', hasHw: false, hwText: '' },
-                    { start: '14:15', end: '15:00', subject: 'Россия- мои горизонты', hasHw: false, hwText: '' }
+                    { start: '08:15', end: '09:00', subject: 'РћР±С‰РµСЃС‚РІРѕР·РЅР°РЅРёРµ', hasHw: false, hwText: '' },
+                    { start: '09:15', end: '10:00', subject: 'РћР±С‰РµСЃС‚РІРѕР·РЅР°РЅРёРµ', hasHw: false, hwText: '' },
+                    { start: '10:15', end: '11:00', subject: 'Р¤РёР·РєСѓР»СЊС‚СѓСЂР°', hasHw: false, hwText: '' },
+                    { start: '11:15', end: '12:00', subject: 'Р“РµРѕРјРµС‚СЂРёСЏ', hasHw: false, hwText: '' },
+                    { start: '12:15', end: '13:00', subject: 'Р‘РёРѕР»РѕРіРёСЏ', hasHw: true, hwText: '' },
+                    { start: '13:15', end: '14:00', subject: 'Р¤РёР·РёРєР°', hasHw: false, hwText: '' },
+                    { start: '14:15', end: '15:00', subject: 'Р РѕСЃСЃРёСЏ- РјРѕРё РіРѕСЂРёР·РѕРЅС‚С‹', hasHw: false, hwText: '' }
                 ],
                 fri: [
-                    { start: '08:15', end: '09:00', subject: 'Физкультура', hasHw: false, hwText: '' },
-                    { start: '09:15', end: '10:00', subject: 'Алгебра', hasHw: false, hwText: '' },
-                    { start: '10:15', end: '11:00', subject: 'Алгебра', hasHw: false, hwText: '' },
-                    { start: '11:15', end: '12:00', subject: 'География', hasHw: false, hwText: '' },
-                    { start: '12:15', end: '13:00', subject: 'Англ. яз.', hasHw: false, hwText: '' },
-                    { start: '13:15', end: '14:00', subject: 'Русский язык', hasHw: true, hwText: '' }
+                    { start: '08:15', end: '09:00', subject: 'Р¤РёР·РєСѓР»СЊС‚СѓСЂР°', hasHw: false, hwText: '' },
+                    { start: '09:15', end: '10:00', subject: 'РђР»РіРµР±СЂР°', hasHw: false, hwText: '' },
+                    { start: '10:15', end: '11:00', subject: 'РђР»РіРµР±СЂР°', hasHw: false, hwText: '' },
+                    { start: '11:15', end: '12:00', subject: 'Р“РµРѕРіСЂР°С„РёСЏ', hasHw: false, hwText: '' },
+                    { start: '12:15', end: '13:00', subject: 'РђРЅРіР». СЏР·.', hasHw: false, hwText: '' },
+                    { start: '13:15', end: '14:00', subject: 'Р СѓСЃСЃРєРёР№ СЏР·С‹Рє', hasHw: true, hwText: '' }
                 ],
                 sat: []
             };
 
             const DEFAULT_VACATIONS = [
                 {
-                    name: 'Осенние каникулы',
+                    name: 'РћСЃРµРЅРЅРёРµ РєР°РЅРёРєСѓР»С‹',
                     start: '2026-10-26',
                     end: '2026-11-04',
-                    note: 'Отдых после 1-й четверти'
+                    note: 'РћС‚РґС‹С… РїРѕСЃР»Рµ 1-Р№ С‡РµС‚РІРµСЂС‚Рё'
                 },
                 {
-                    name: 'Зимние каникулы',
+                    name: 'Р—РёРјРЅРёРµ РєР°РЅРёРєСѓР»С‹',
                     start: '2026-12-30',
                     end: '2027-01-10',
-                    note: 'Новогодние каникулы'
+                    note: 'РќРѕРІРѕРіРѕРґРЅРёРµ РєР°РЅРёРєСѓР»С‹'
                 },
                 {
-                    name: 'Дополнительные каникулы (1 класс)',
+                    name: 'Р”РѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Рµ РєР°РЅРёРєСѓР»С‹ (1 РєР»Р°СЃСЃ)',
                     start: '2027-02-15',
                     end: '2027-02-21',
-                    note: 'Опционально для первоклассников'
+                    note: 'РћРїС†РёРѕРЅР°Р»СЊРЅРѕ РґР»СЏ РїРµСЂРІРѕРєР»Р°СЃСЃРЅРёРєРѕРІ'
                 },
                 {
-                    name: 'Весенние каникулы',
+                    name: 'Р’РµСЃРµРЅРЅРёРµ РєР°РЅРёРєСѓР»С‹',
                     start: '2027-03-27',
                     end: '2027-04-04',
-                    note: 'Отдых перед 4-й четвертью'
+                    note: 'РћС‚РґС‹С… РїРµСЂРµРґ 4-Р№ С‡РµС‚РІРµСЂС‚СЊСЋ'
                 },
                 {
-                    name: 'Летние каникулы',
+                    name: 'Р›РµС‚РЅРёРµ РєР°РЅРёРєСѓР»С‹',
                     start: '2027-05-27',
                     end: '2027-08-31',
-                    note: 'Большие летние каникулы'
+                    note: 'Р‘РѕР»СЊС€РёРµ Р»РµС‚РЅРёРµ РєР°РЅРёРєСѓР»С‹'
                 }
             ];
 
             /* =========================================================================
-               2. БЕЗОПАСНОЕ ХРАНИЛИЩЕ LOCALSTORAGE С ВАЛИДАЦИЕЙ И МИГРАЦИЕЙ
+               2. Р‘Р•Р—РћРџРђРЎРќРћР• РҐР РђРќРР›РР©Р• LOCALSTORAGE РЎ Р’РђР›РР”РђР¦РР•Р™ Р РњРР“Р РђР¦РР•Р™
                ========================================================================= */
             function cloneDefaultState() {
                 return {
@@ -1281,7 +1281,7 @@
                         return cloneDefaultState();
                     }
 
-                    // Проверка структуры дней недели
+                    // РџСЂРѕРІРµСЂРєР° СЃС‚СЂСѓРєС‚СѓСЂС‹ РґРЅРµР№ РЅРµРґРµР»Рё
                     if (!parsed.lessons || typeof parsed.lessons !== 'object') {
                         return cloneDefaultState();
                     }
@@ -1298,7 +1298,7 @@
                         }
                     }
 
-                    // Проверка структуры каникул
+                    // РџСЂРѕРІРµСЂРєР° СЃС‚СЂСѓРєС‚СѓСЂС‹ РєР°РЅРёРєСѓР»
                     if (!Array.isArray(parsed.vacations) || parsed.vacations.length === 0) {
                         parsed.vacations = JSON.parse(JSON.stringify(DEFAULT_VACATIONS));
                     } else {
@@ -1311,7 +1311,7 @@
 
                     return parsed;
                 } catch (err) {
-                    console.warn('Ошибка чтения localStorage, восстановление стандартных данных:', err);
+                    console.warn('РћС€РёР±РєР° С‡С‚РµРЅРёСЏ localStorage, РІРѕСЃСЃС‚Р°РЅРѕРІР»РµРЅРёРµ СЃС‚Р°РЅРґР°СЂС‚РЅС‹С… РґР°РЅРЅС‹С…:', err);
                     return cloneDefaultState();
                 }
             }
@@ -1320,28 +1320,28 @@
                 try {
                     localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
                 } catch (err) {
-                    console.warn('Не удалось сохранить в localStorage:', err);
+                    console.warn('РќРµ СѓРґР°Р»РѕСЃСЊ СЃРѕС…СЂР°РЅРёС‚СЊ РІ localStorage:', err);
                 }
             }
 
             let appData = validateAndLoadState();
 
             /* =========================================================================
-               3. РАБОТА С ДАТАМИ, ЧАСОВЫМИ ПОЯСАМИ И ПЕРИОДАМИ КАНИКУЛ
+               3. Р РђР‘РћРўРђ РЎ Р”РђРўРђРњР, Р§РђРЎРћР’Р«РњР РџРћРЇРЎРђРњР Р РџР•Р РРћР”РђРњР РљРђРќРРљРЈР›
                ========================================================================= */
-            // Возвращает объект Date в локальном времени на 00:00:00
+            // Р’РѕР·РІСЂР°С‰Р°РµС‚ РѕР±СЉРµРєС‚ Date РІ Р»РѕРєР°Р»СЊРЅРѕРј РІСЂРµРјРµРЅРё РЅР° 00:00:00
             function getLocalStartOfDay(dateObj) {
                 return new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate(), 0, 0, 0, 0);
             }
 
-            // Парсинг 'YYYY-MM-DD' строго в локальное время (без сдвига UTC)
+            // РџР°СЂСЃРёРЅРі 'YYYY-MM-DD' СЃС‚СЂРѕРіРѕ РІ Р»РѕРєР°Р»СЊРЅРѕРµ РІСЂРµРјСЏ (Р±РµР· СЃРґРІРёРіР° UTC)
             function parseLocalYMD(ymdStr) {
                 const parts = ymdStr.split('-').map(Number);
                 if (parts.length !== 3 || parts.some(isNaN)) return new Date();
                 return new Date(parts[0], parts[1] - 1, parts[2], 0, 0, 0, 0);
             }
 
-            // Форматирование Date в 'YYYY-MM-DD'
+            // Р¤РѕСЂРјР°С‚РёСЂРѕРІР°РЅРёРµ Date РІ 'YYYY-MM-DD'
             function formatLocalYMD(dateObj) {
                 const y = dateObj.getFullYear();
                 const m = String(dateObj.getMonth() + 1).padStart(2, '0');
@@ -1349,27 +1349,27 @@
                 return `${y}-${m}-${d}`;
             }
 
-            // Форматирование даты по-русски ("26 октября 2026")
+            // Р¤РѕСЂРјР°С‚РёСЂРѕРІР°РЅРёРµ РґР°С‚С‹ РїРѕ-СЂСѓСЃСЃРєРё ("26 РѕРєС‚СЏР±СЂСЏ 2026")
             const MONTHS_GENITIVE = [
-                'января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
-                'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'
+                'СЏРЅРІР°СЂСЏ', 'С„РµРІСЂР°Р»СЏ', 'РјР°СЂС‚Р°', 'Р°РїСЂРµР»СЏ', 'РјР°СЏ', 'РёСЋРЅСЏ',
+                'РёСЋР»СЏ', 'Р°РІРіСѓСЃС‚Р°', 'СЃРµРЅС‚СЏР±СЂСЏ', 'РѕРєС‚СЏР±СЂСЏ', 'РЅРѕСЏР±СЂСЏ', 'РґРµРєР°Р±СЂСЏ'
             ];
-            const MONTHS_SHORT = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
-            const WEEKDAYS_FULL = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+            const MONTHS_SHORT = ['СЏРЅРІ', 'С„РµРІ', 'РјР°СЂ', 'Р°РїСЂ', 'РјР°СЏ', 'РёСЋРЅ', 'РёСЋР»', 'Р°РІРі', 'СЃРµРЅ', 'РѕРєС‚', 'РЅРѕСЏ', 'РґРµРє'];
+            const WEEKDAYS_FULL = ['Р’РѕСЃРєСЂРµСЃРµРЅСЊРµ', 'РџРѕРЅРµРґРµР»СЊРЅРёРє', 'Р’С‚РѕСЂРЅРёРє', 'РЎСЂРµРґР°', 'Р§РµС‚РІРµСЂРі', 'РџСЏС‚РЅРёС†Р°', 'РЎСѓР±Р±РѕС‚Р°'];
 
             function formatRuDate(dateObj, withYear = false) {
                 const base = `${dateObj.getDate()} ${MONTHS_GENITIVE[dateObj.getMonth()]}`;
                 return withYear ? `${base} ${dateObj.getFullYear()}` : base;
             }
 
-            // Вычисление понедельника с учётом смещения недели (0 = эта, 1 = следующая)
+            // Р’С‹С‡РёСЃР»РµРЅРёРµ РїРѕРЅРµРґРµР»СЊРЅРёРєР° СЃ СѓС‡С‘С‚РѕРј СЃРјРµС‰РµРЅРёСЏ РЅРµРґРµР»Рё (0 = СЌС‚Р°, 1 = СЃР»РµРґСѓСЋС‰Р°СЏ)
             function getMondayForOffset(baseNow, weekOffset) {
-                const day = baseNow.getDay(); // 0 = Вс, 1 = Пн ... 6 = Сб
+                const day = baseNow.getDay(); // 0 = Р’СЃ, 1 = РџРЅ ... 6 = РЎР±
                 const diffToMon = (day === 0 ? -6 : 1 - day) + (weekOffset * 7);
                 return new Date(baseNow.getFullYear(), baseNow.getMonth(), baseNow.getDate() + diffToMon, 0, 0, 0, 0);
             }
 
-            // Массив 6 учебных дней (ПН–СБ) для заданного смещения недели
+            // РњР°СЃСЃРёРІ 6 СѓС‡РµР±РЅС‹С… РґРЅРµР№ (РџРќвЂ“РЎР‘) РґР»СЏ Р·Р°РґР°РЅРЅРѕРіРѕ СЃРјРµС‰РµРЅРёСЏ РЅРµРґРµР»Рё
             function buildWeekDaysArray(baseNow, weekOffset) {
                 const monday = getMondayForOffset(baseNow, weekOffset);
                 const todayYMD = formatLocalYMD(baseNow);
@@ -1389,15 +1389,15 @@
                 });
             }
 
-            // Ключ сегодняшнего дня ('mon'..'sat' или 'mon' если воскресенье)
+            // РљР»СЋС‡ СЃРµРіРѕРґРЅСЏС€РЅРµРіРѕ РґРЅСЏ ('mon'..'sat' РёР»Рё 'mon' РµСЃР»Рё РІРѕСЃРєСЂРµСЃРµРЅСЊРµ)
             function getInitialSelectedDayKey(now) {
                 const d = now.getDay();
-                if (d === 0) return 'mon'; // В воскресенье по умолчанию показываем ПН
+                if (d === 0) return 'mon'; // Р’ РІРѕСЃРєСЂРµСЃРµРЅСЊРµ РїРѕ СѓРјРѕР»С‡Р°РЅРёСЋ РїРѕРєР°Р·С‹РІР°РµРј РџРќ
                 const found = DAY_KEYS.find(k => DAY_META[k].jsDay === d);
                 return found || 'mon';
             }
 
-            // Проверка попадания конкретной даты в каникулы
+            // РџСЂРѕРІРµСЂРєР° РїРѕРїР°РґР°РЅРёСЏ РєРѕРЅРєСЂРµС‚РЅРѕР№ РґР°С‚С‹ РІ РєР°РЅРёРєСѓР»С‹
             function findVacationForDate(targetDate) {
                 const targetTime = getLocalStartOfDay(targetDate).getTime();
                 for (const vac of appData.vacations) {
@@ -1411,7 +1411,7 @@
                 return null;
             }
 
-            // Поиск ближайших будущих каникул от текущей даты
+            // РџРѕРёСЃРє Р±Р»РёР¶Р°Р№С€РёС… Р±СѓРґСѓС‰РёС… РєР°РЅРёРєСѓР» РѕС‚ С‚РµРєСѓС‰РµР№ РґР°С‚С‹
             function findNextUpcomingVacation(now) {
                 const todayStart = getLocalStartOfDay(now).getTime();
                 let nearest = null;
@@ -1430,7 +1430,7 @@
                 return nearest;
             }
 
-            // Разница в календарных днях включительно
+            // Р Р°Р·РЅРёС†Р° РІ РєР°Р»РµРЅРґР°СЂРЅС‹С… РґРЅСЏС… РІРєР»СЋС‡РёС‚РµР»СЊРЅРѕ
             function getInclusiveDaysCount(startStr, endStr) {
                 const s = parseLocalYMD(startStr).getTime();
                 const e = parseLocalYMD(endStr).getTime();
@@ -1438,17 +1438,17 @@
             }
 
             /* =========================================================================
-               4. СОСТОЯНИЕ ИНТЕРФЕЙСА
+               4. РЎРћРЎРўРћРЇРќРР• РРќРўР•Р Р¤Р•Р™РЎРђ
                ========================================================================= */
             let currentTodayYMD = formatLocalYMD(new Date());
             let activeView = 'day'; // 'day' | 'week' | 'vacations'
-            let weekOffset = 0; // 0 = текущая неделя, 1 = следующая неделя
+            let weekOffset = 0; // 0 = С‚РµРєСѓС‰Р°СЏ РЅРµРґРµР»СЏ, 1 = СЃР»РµРґСѓСЋС‰Р°СЏ РЅРµРґРµР»СЏ
             let selectedDayKey = getInitialSelectedDayKey(new Date());
             let showLessonsDuringVacation = false;
             let resetConfirmTimer = null;
 
             /* =========================================================================
-               5. ЖИВОЙ СТАТУС-БАР ЗВОНКОВ И УРОКОВ
+               5. Р–РР’РћР™ РЎРўРђРўРЈРЎ-Р‘РђР  Р—Р’РћРќРљРћР’ Р РЈР РћРљРћР’
                ========================================================================= */
             function parseTimeToMinutes(hhmm) {
                 const [h, m] = hhmm.split(':').map(Number);
@@ -1467,18 +1467,18 @@
             function declensionDays(n) {
                 const abs = Math.abs(n) % 100;
                 const n1 = abs % 10;
-                if (abs > 10 && abs < 20) return `${n} дней`;
-                if (n1 > 1 && n1 < 5) return `${n} дня`;
-                if (n1 === 1) return `${n} день`;
-                return `${n} дней`;
+                if (abs > 10 && abs < 20) return `${n} РґРЅРµР№`;
+                if (n1 > 1 && n1 < 5) return `${n} РґРЅСЏ`;
+                if (n1 === 1) return `${n} РґРµРЅСЊ`;
+                return `${n} РґРЅРµР№`;
             }
 
             function updateLiveStatusBar(now) {
-                // Обновляем строку времени в шапке
+                // РћР±РЅРѕРІР»СЏРµРј СЃС‚СЂРѕРєСѓ РІСЂРµРјРµРЅРё РІ С€Р°РїРєРµ
                 const pad = n => String(n).padStart(2, '0');
                 const timeStr = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
                 document.getElementById('liveDateTimeText').textContent =
-                    `${WEEKDAYS_FULL[now.getDay()]}, ${now.getDate()} ${MONTHS_SHORT[now.getMonth()]} • ${timeStr}`;
+                    `${WEEKDAYS_FULL[now.getDay()]}, ${now.getDate()} ${MONTHS_SHORT[now.getMonth()]} вЂў ${timeStr}`;
 
                 const badgeEl = document.getElementById('statusBadge');
                 const dotEl = document.getElementById('statusDot');
@@ -1490,7 +1490,7 @@
                 const trackEl = document.getElementById('statusProgressTrack');
                 const fillEl = document.getElementById('statusProgressFill');
 
-                // 1. Проверяем, не идут ли прямо сейчас каникулы
+                // 1. РџСЂРѕРІРµСЂСЏРµРј, РЅРµ РёРґСѓС‚ Р»Рё РїСЂСЏРјРѕ СЃРµР№С‡Р°СЃ РєР°РЅРёРєСѓР»С‹
                 const activeVacation = findVacationForDate(now);
                 if (activeVacation) {
                     const endT = parseLocalYMD(activeVacation.end).getTime();
@@ -1500,38 +1500,38 @@
                     badgeEl.style.color = 'var(--accent-green)';
                     dotEl.style.background = 'var(--accent-green)';
                     dotEl.classList.remove('pulse');
-                    badgeTextEl.textContent = 'Каникулы';
+                    badgeTextEl.textContent = 'РљР°РЅРёРєСѓР»С‹';
                     titleEl.textContent = activeVacation.name;
-                    subEl.textContent = `В школу ${formatRuDate(activeVacation.returnDate)}`;
+                    subEl.textContent = `Р’ С€РєРѕР»Сѓ ${formatRuDate(activeVacation.returnDate)}`;
                     timerEl.textContent = declensionDays(daysLeft);
-                    captionEl.textContent = 'до конца отдыха';
+                    captionEl.textContent = 'РґРѕ РєРѕРЅС†Р° РѕС‚РґС‹С…Р°';
                     trackEl.classList.add('hidden');
                     return;
                 }
 
-                const jsDay = now.getDay(); // 0 = Вс, 6 = Сб
+                const jsDay = now.getDay(); // 0 = Р’СЃ, 6 = РЎР±
                 const dayKey = DAY_KEYS.find(k => DAY_META[k].jsDay === jsDay);
                 const todayLessons = dayKey ? (appData.lessons[dayKey] || []) : [];
 
-                // 2. Выходной день (Воскресенье или Суббота без уроков)
+                // 2. Р’С‹С…РѕРґРЅРѕР№ РґРµРЅСЊ (Р’РѕСЃРєСЂРµСЃРµРЅСЊРµ РёР»Рё РЎСѓР±Р±РѕС‚Р° Р±РµР· СѓСЂРѕРєРѕРІ)
                 if (jsDay === 0 || todayLessons.length === 0) {
                     const daysToMon = jsDay === 0 ? 1 : (jsDay === 6 ? 2 : 1);
                     const monLessons = appData.lessons.mon || [];
-                    const firstMonSubj = monLessons.length > 0 ? monLessons[0].subject : 'учёба';
+                    const firstMonSubj = monLessons.length > 0 ? monLessons[0].subject : 'СѓС‡С‘Р±Р°';
 
                     badgeEl.style.color = 'var(--accent-green)';
                     dotEl.style.background = 'var(--accent-green)';
                     dotEl.classList.remove('pulse');
-                    badgeTextEl.textContent = 'Выходной день';
-                    titleEl.textContent = 'Сегодня уроков нет';
-                    subEl.textContent = `В понедельник 1-й урок: ${firstMonSubj}`;
+                    badgeTextEl.textContent = 'Р’С‹С…РѕРґРЅРѕР№ РґРµРЅСЊ';
+                    titleEl.textContent = 'РЎРµРіРѕРґРЅСЏ СѓСЂРѕРєРѕРІ РЅРµС‚';
+                    subEl.textContent = `Р’ РїРѕРЅРµРґРµР»СЊРЅРёРє 1-Р№ СѓСЂРѕРє: ${firstMonSubj}`;
                     timerEl.textContent = declensionDays(daysToMon);
-                    captionEl.textContent = 'до понедельника';
+                    captionEl.textContent = 'РґРѕ РїРѕРЅРµРґРµР»СЊРЅРёРєР°';
                     trackEl.classList.add('hidden');
                     return;
                 }
 
-                // 3. Будний учебный день — расчёт звонков в секундах с начала суток
+                // 3. Р‘СѓРґРЅРёР№ СѓС‡РµР±РЅС‹Р№ РґРµРЅСЊ вЂ” СЂР°СЃС‡С‘С‚ Р·РІРѕРЅРєРѕРІ РІ СЃРµРєСѓРЅРґР°С… СЃ РЅР°С‡Р°Р»Р° СЃСѓС‚РѕРє
                 const nowSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
 
                 for (let i = 0; i < todayLessons.length; i++) {
@@ -1539,22 +1539,22 @@
                     const startSec = parseTimeToMinutes(lesson.start) * 60;
                     const endSec = parseTimeToMinutes(lesson.end) * 60;
 
-                    // До 1-го урока
+                    // Р”Рѕ 1-РіРѕ СѓСЂРѕРєР°
                     if (i === 0 && nowSec < startSec) {
                         const diff = startSec - nowSec;
                         badgeEl.style.color = 'var(--accent-amber)';
                         dotEl.style.background = 'var(--accent-amber)';
                         dotEl.classList.remove('pulse');
-                        badgeTextEl.textContent = 'Утро • Скоро звонок';
-                        titleEl.textContent = `1-й урок: ${lesson.subject}`;
-                        subEl.textContent = `Начало в ${lesson.start}`;
+                        badgeTextEl.textContent = 'РЈС‚СЂРѕ вЂў РЎРєРѕСЂРѕ Р·РІРѕРЅРѕРє';
+                        titleEl.textContent = `1-Р№ СѓСЂРѕРє: ${lesson.subject}`;
+                        subEl.textContent = `РќР°С‡Р°Р»Рѕ РІ ${lesson.start}`;
                         timerEl.textContent = formatSecondsHMS(diff);
-                        captionEl.textContent = 'до 1-го урока';
+                        captionEl.textContent = 'РґРѕ 1-РіРѕ СѓСЂРѕРєР°';
                         trackEl.classList.add('hidden');
                         return;
                     }
 
-                    // Идёт урок
+                    // РРґС‘С‚ СѓСЂРѕРє
                     if (nowSec >= startSec && nowSec < endSec) {
                         const total = Math.max(1, endSec - startSec);
                         const elapsed = nowSec - startSec;
@@ -1565,19 +1565,19 @@
                         badgeEl.style.color = 'var(--accent-blue)';
                         dotEl.style.background = 'var(--accent-blue)';
                         dotEl.classList.add('pulse');
-                        badgeTextEl.textContent = `Идёт ${i + 1}-й урок`;
+                        badgeTextEl.textContent = `РРґС‘С‚ ${i + 1}-Р№ СѓСЂРѕРє`;
                         titleEl.textContent = lesson.subject;
                         subEl.textContent = nextLesson
-                            ? `Далее: ${nextLesson.subject} в ${nextLesson.start}`
-                            : 'Это последний урок на сегодня';
+                            ? `Р”Р°Р»РµРµ: ${nextLesson.subject} РІ ${nextLesson.start}`
+                            : 'Р­С‚Рѕ РїРѕСЃР»РµРґРЅРёР№ СѓСЂРѕРє РЅР° СЃРµРіРѕРґРЅСЏ';
                         timerEl.textContent = formatSecondsHMS(remain);
-                        captionEl.textContent = 'до конца урока';
+                        captionEl.textContent = 'РґРѕ РєРѕРЅС†Р° СѓСЂРѕРєР°';
                         trackEl.classList.remove('hidden');
                         fillEl.style.width = `${pct}%`;
                         return;
                     }
 
-                    // Перемена между уроками
+                    // РџРµСЂРµРјРµРЅР° РјРµР¶РґСѓ СѓСЂРѕРєР°РјРё
                     if (i < todayLessons.length - 1) {
                         const nextLesson = todayLessons[i + 1];
                         const nextStartSec = parseTimeToMinutes(nextLesson.start) * 60;
@@ -1590,11 +1590,11 @@
                             badgeEl.style.color = 'var(--accent-green)';
                             dotEl.style.background = 'var(--accent-green)';
                             dotEl.classList.remove('pulse');
-                            badgeTextEl.textContent = 'Перемена';
-                            titleEl.textContent = `Далее: ${nextLesson.subject}`;
-                            subEl.textContent = `Начало в ${nextLesson.start}`;
+                            badgeTextEl.textContent = 'РџРµСЂРµРјРµРЅР°';
+                            titleEl.textContent = `Р”Р°Р»РµРµ: ${nextLesson.subject}`;
+                            subEl.textContent = `РќР°С‡Р°Р»Рѕ РІ ${nextLesson.start}`;
                             timerEl.textContent = formatSecondsHMS(remainBreak);
-                            captionEl.textContent = 'до звонка';
+                            captionEl.textContent = 'РґРѕ Р·РІРѕРЅРєР°';
                             trackEl.classList.remove('hidden');
                             fillEl.style.width = `${pct}%`;
                             return;
@@ -1602,29 +1602,29 @@
                     }
                 }
 
-                // 4. После последнего урока — анонс 1-го урока на завтра
+                // 4. РџРѕСЃР»Рµ РїРѕСЃР»РµРґРЅРµРіРѕ СѓСЂРѕРєР° вЂ” Р°РЅРѕРЅСЃ 1-РіРѕ СѓСЂРѕРєР° РЅР° Р·Р°РІС‚СЂР°
                 const nextDayIdx = (DAY_KEYS.indexOf(dayKey) + 1) % DAY_KEYS.length;
                 const tomorrowKey = DAY_KEYS[nextDayIdx];
                 const tomorrowLessons = appData.lessons[tomorrowKey] || [];
                 const nextVac = findNextUpcomingVacation(now);
 
                 let tomorrowText = tomorrowLessons.length > 0
-                    ? `Завтра (${DAY_META[tomorrowKey].short}): 1-й урок — ${tomorrowLessons[0].subject} (${tomorrowLessons[0].start})`
-                    : `Завтра (${DAY_META[tomorrowKey].full}) уроков нет`;
+                    ? `Р—Р°РІС‚СЂР° (${DAY_META[tomorrowKey].short}): 1-Р№ СѓСЂРѕРє вЂ” ${tomorrowLessons[0].subject} (${tomorrowLessons[0].start})`
+                    : `Р—Р°РІС‚СЂР° (${DAY_META[tomorrowKey].full}) СѓСЂРѕРєРѕРІ РЅРµС‚`;
 
                 badgeEl.style.color = 'var(--text-secondary)';
                 dotEl.style.background = 'var(--text-secondary)';
                 dotEl.classList.remove('pulse');
-                badgeTextEl.textContent = 'Уроки окончены';
-                titleEl.textContent = 'Уроки на сегодня закончились';
+                badgeTextEl.textContent = 'РЈСЂРѕРєРё РѕРєРѕРЅС‡РµРЅС‹';
+                titleEl.textContent = 'РЈСЂРѕРєРё РЅР° СЃРµРіРѕРґРЅСЏ Р·Р°РєРѕРЅС‡РёР»РёСЃСЊ';
                 subEl.textContent = tomorrowText;
-                timerEl.textContent = nextVac ? declensionDays(nextVac.daysUntil) : 'Отдых';
-                captionEl.textContent = nextVac ? 'до каникул' : 'свободно';
+                timerEl.textContent = nextVac ? declensionDays(nextVac.daysUntil) : 'РћС‚РґС‹С…';
+                captionEl.textContent = nextVac ? 'РґРѕ РєР°РЅРёРєСѓР»' : 'СЃРІРѕР±РѕРґРЅРѕ';
                 trackEl.classList.add('hidden');
             }
 
             /* =========================================================================
-               6. РЕНДЕРИНГ ВКЛАДОК, ДНЕЙ НЕДЕЛИ, УРОКОВ И КАНИКУЛ
+               6. Р Р•РќР”Р•Р РРќР“ Р’РљР›РђР”РћРљ, Р”РќР•Р™ РќР•Р”Р•Р›Р, РЈР РћРљРћР’ Р РљРђРќРРљРЈР›
                ========================================================================= */
             function escapeHTML(str) {
                 const div = document.createElement('div');
@@ -1639,19 +1639,19 @@
                 const vacBanner = document.getElementById('vacationDayBanner');
                 const btnGoToday = document.getElementById('btnGoToday');
 
-                // Ширина виджета для режима "Неделя"
+                // РЁРёСЂРёРЅР° РІРёРґР¶РµС‚Р° РґР»СЏ СЂРµР¶РёРјР° "РќРµРґРµР»СЏ"
                 if (activeView === 'week') {
                     shell.classList.add('wide-mode');
                 } else {
                     shell.classList.remove('wide-mode');
                 }
 
-                // Активная вкладка в переключателе режимов
+                // РђРєС‚РёРІРЅР°СЏ РІРєР»Р°РґРєР° РІ РїРµСЂРµРєР»СЋС‡Р°С‚РµР»Рµ СЂРµР¶РёРјРѕРІ
                 document.querySelectorAll('.mode-tab').forEach(btn => {
                     btn.classList.toggle('active', btn.dataset.view === activeView);
                 });
 
-                // Показываем кнопку "Сегодня", если пользователь ушёл на другую неделю или другой день
+                // РџРѕРєР°Р·С‹РІР°РµРј РєРЅРѕРїРєСѓ "РЎРµРіРѕРґРЅСЏ", РµСЃР»Рё РїРѕР»СЊР·РѕРІР°С‚РµР»СЊ СѓС€С‘Р» РЅР° РґСЂСѓРіСѓСЋ РЅРµРґРµР»СЋ РёР»Рё РґСЂСѓРіРѕР№ РґРµРЅСЊ
                 const realTodayKey = getInitialSelectedDayKey(now);
                 const isNotToday = weekOffset !== 0 || (activeView === 'day' && selectedDayKey !== realTodayKey);
                 btnGoToday.classList.toggle('hidden', !isNotToday);
@@ -1663,21 +1663,21 @@
                     return;
                 }
 
-                // Отображаем блок выбора недели и 6 дней (ПН-СБ)
+                // РћС‚РѕР±СЂР°Р¶Р°РµРј Р±Р»РѕРє РІС‹Р±РѕСЂР° РЅРµРґРµР»Рё Рё 6 РґРЅРµР№ (РџРќ-РЎР‘)
                 calSection.classList.remove('hidden');
                 const weekDays = buildWeekDaysArray(now, weekOffset);
 
-                // Заголовок диапазона недели
+                // Р—Р°РіРѕР»РѕРІРѕРє РґРёР°РїР°Р·РѕРЅР° РЅРµРґРµР»Рё
                 const firstDay = weekDays[0].dateObj;
                 const lastDay = weekDays[5].dateObj;
-                const prefix = weekOffset === 0 ? 'Эта неделя' : 'След. неделя';
+                const prefix = weekOffset === 0 ? 'Р­С‚Р° РЅРµРґРµР»СЏ' : 'РЎР»РµРґ. РЅРµРґРµР»СЏ';
                 document.getElementById('weekRangeLabel').textContent =
-                    `${prefix}: ${firstDay.getDate()} ${MONTHS_SHORT[firstDay.getMonth()]} — ${lastDay.getDate()} ${MONTHS_SHORT[lastDay.getMonth()]}`;
+                    `${prefix}: ${firstDay.getDate()} ${MONTHS_SHORT[firstDay.getMonth()]} вЂ” ${lastDay.getDate()} ${MONTHS_SHORT[lastDay.getMonth()]}`;
 
                 document.getElementById('btnThisWeek').classList.toggle('active', weekOffset === 0);
                 document.getElementById('btnNextWeek').classList.toggle('active', weekOffset === 1);
 
-                // Кружки дней ПН–СБ
+                // РљСЂСѓР¶РєРё РґРЅРµР№ РџРќвЂ“РЎР‘
                 const daysGrid = document.getElementById('daysGrid');
                 daysGrid.innerHTML = weekDays.map(d => {
                     const isSelected = activeView === 'day' && d.key === selectedDayKey;
@@ -1693,12 +1693,12 @@
                                 <span class="day-num">${d.dayNum}</span>
                                 <span class="day-short">${d.short}</span>
                             </div>
-                            <span class="day-today-tag">${d.isToday ? 'сегодня' : ''}</span>
+                            <span class="day-today-tag">${d.isToday ? 'СЃРµРіРѕРґРЅСЏ' : ''}</span>
                         </button>
                     `;
                 }).join('');
 
-                // Обработчики клика на дни недели
+                // РћР±СЂР°Р±РѕС‚С‡РёРєРё РєР»РёРєР° РЅР° РґРЅРё РЅРµРґРµР»Рё
                 daysGrid.querySelectorAll('.day-btn').forEach(btn => {
                     btn.addEventListener('click', () => {
                         selectedDayKey = btn.dataset.dayKey;
@@ -1720,9 +1720,9 @@
 
             function renderLessonCardHTML(dayKey, lesson, idx, stateClass) {
                 const hwPillClass = lesson.hasHw ? 'hw-pill' : 'hw-pill is-off';
-                const liveBadge = stateClass === 'is-active' ? '<span class="badge-live">Сейчас</span>' : '';
+                const liveBadge = stateClass === 'is-active' ? '<span class="badge-live">РЎРµР№С‡Р°СЃ</span>' : '';
                 const hwNote = lesson.hwText
-                    ? `<span class="lesson-hw-preview">• ${escapeHTML(lesson.hwText)}</span>`
+                    ? `<span class="lesson-hw-preview">вЂў ${escapeHTML(lesson.hwText)}</span>`
                     : '';
 
                 return `
@@ -1734,12 +1734,12 @@
                                 ${liveBadge}
                             </div>
                             <div class="lesson-meta-row">
-                                <span class="lesson-time">${escapeHTML(lesson.start)}—${escapeHTML(lesson.end)}</span>
+                                <span class="lesson-time">${escapeHTML(lesson.start)}вЂ”${escapeHTML(lesson.end)}</span>
                                 ${hwNote}
                             </div>
                         </div>
-                        <button type="button" class="${hwPillClass}" data-hw-toggle="1" data-day="${dayKey}" data-idx="${idx}" title="Переключить отметку ДЗ">
-                            ДЗ
+                        <button type="button" class="${hwPillClass}" data-hw-toggle="1" data-day="${dayKey}" data-idx="${idx}" title="РџРµСЂРµРєР»СЋС‡РёС‚СЊ РѕС‚РјРµС‚РєСѓ Р”Р—">
+                            Р”Р—
                         </button>
                     </article>
                 `;
@@ -1752,38 +1752,38 @@
                 const vacationOnSelectedDay = findVacationForDate(selectedDayObj.dateObj);
                 const lessons = appData.lessons[selectedDayKey] || [];
 
-                // Проверка попадания выбранного дня на каникулы
+                // РџСЂРѕРІРµСЂРєР° РїРѕРїР°РґР°РЅРёСЏ РІС‹Р±СЂР°РЅРЅРѕРіРѕ РґРЅСЏ РЅР° РєР°РЅРёРєСѓР»С‹
                 if (vacationOnSelectedDay) {
                     vacBanner.classList.remove('hidden');
-                    document.getElementById('vacationBannerTitle').textContent = `Сейчас каникулы! (${vacationOnSelectedDay.name})`;
+                    document.getElementById('vacationBannerTitle').textContent = `РЎРµР№С‡Р°СЃ РєР°РЅРёРєСѓР»С‹! (${vacationOnSelectedDay.name})`;
                     document.getElementById('vacationBannerDesc').textContent =
-                        `Период: ${formatRuDate(parseLocalYMD(vacationOnSelectedDay.start))} — ${formatRuDate(parseLocalYMD(vacationOnSelectedDay.end))}. Выход на учёбу: ${formatRuDate(vacationOnSelectedDay.returnDate)}.`;
+                        `РџРµСЂРёРѕРґ: ${formatRuDate(parseLocalYMD(vacationOnSelectedDay.start))} вЂ” ${formatRuDate(parseLocalYMD(vacationOnSelectedDay.end))}. Р’С‹С…РѕРґ РЅР° СѓС‡С‘Р±Сѓ: ${formatRuDate(vacationOnSelectedDay.returnDate)}.`;
 
                     const toggleBtn = document.getElementById('btnToggleShowLessonsOnVacation');
                     toggleBtn.textContent = showLessonsDuringVacation
-                        ? 'Скрыть сетку уроков'
-                        : 'Посмотреть уроки всё равно';
+                        ? 'РЎРєСЂС‹С‚СЊ СЃРµС‚РєСѓ СѓСЂРѕРєРѕРІ'
+                        : 'РџРѕСЃРјРѕС‚СЂРµС‚СЊ СѓСЂРѕРєРё РІСЃС‘ СЂР°РІРЅРѕ';
 
                     if (!showLessonsDuringVacation) {
                         contentArea.innerHTML = '';
-                        updateFooterText(now, `${selectedDayObj.full} • Каникулы`);
+                        updateFooterText(now, `${selectedDayObj.full} вЂў РљР°РЅРёРєСѓР»С‹`);
                         return;
                     }
                 } else {
                     vacBanner.classList.add('hidden');
                 }
 
-                // Отрисовка списка уроков выбранного дня
+                // РћС‚СЂРёСЃРѕРІРєР° СЃРїРёСЃРєР° СѓСЂРѕРєРѕРІ РІС‹Р±СЂР°РЅРЅРѕРіРѕ РґРЅСЏ
                 if (lessons.length === 0) {
                     contentArea.innerHTML = `
                         <div class="empty-state">
-                            <h3>${selectedDayObj.full} — выходной</h3>
-                            <p>В расписании на этот день уроков нет. Можно добавить факультатив или кружок.</p>
-                            <button type="button" class="btn-primary" id="btnEmptyAddLesson">+ Добавить урок</button>
+                            <h3>${selectedDayObj.full} вЂ” РІС‹С…РѕРґРЅРѕР№</h3>
+                            <p>Р’ СЂР°СЃРїРёСЃР°РЅРёРё РЅР° СЌС‚РѕС‚ РґРµРЅСЊ СѓСЂРѕРєРѕРІ РЅРµС‚. РњРѕР¶РЅРѕ РґРѕР±Р°РІРёС‚СЊ С„Р°РєСѓР»СЊС‚Р°С‚РёРІ РёР»Рё РєСЂСѓР¶РѕРє.</p>
+                            <button type="button" class="btn-primary" id="btnEmptyAddLesson">+ Р”РѕР±Р°РІРёС‚СЊ СѓСЂРѕРє</button>
                         </div>
                     `;
                     document.getElementById('btnEmptyAddLesson').addEventListener('click', () => openLessonModal(selectedDayKey, -1));
-                    updateFooterText(now, `${selectedDayObj.full}: уроков нет`);
+                    updateFooterText(now, `${selectedDayObj.full}: СѓСЂРѕРєРѕРІ РЅРµС‚`);
                     return;
                 }
 
@@ -1803,14 +1803,14 @@
 
                 contentArea.innerHTML = `
                     ${cardsHTML}
-                    <button type="button" class="btn-add-full" id="btnDayAddLesson">+ Добавить урок</button>
+                    <button type="button" class="btn-add-full" id="btnDayAddLesson">+ Р”РѕР±Р°РІРёС‚СЊ СѓСЂРѕРє</button>
                 `;
 
                 bindLessonCardEvents(contentArea);
                 document.getElementById('btnDayAddLesson').addEventListener('click', () => openLessonModal(selectedDayKey, -1));
 
                 const hwCount = lessons.filter(l => l.hasHw).length;
-                updateFooterText(now, `${selectedDayObj.full}: ${lessons.length} ур. • С ДЗ: ${hwCount}`);
+                updateFooterText(now, `${selectedDayObj.full}: ${lessons.length} СѓСЂ. вЂў РЎ Р”Р—: ${hwCount}`);
             }
 
             function renderWeekView(now, weekDays) {
@@ -1825,7 +1825,7 @@
                     const vac = findVacationForDate(d.dateObj);
 
                     const bodyHTML = lessons.length === 0
-                        ? `<p style="font-size: 12px; color: var(--text-secondary); padding: 4px 2px;">Выходной день</p>`
+                        ? `<p style="font-size: 12px; color: var(--text-secondary); padding: 4px 2px;">Р’С‹С…РѕРґРЅРѕР№ РґРµРЅСЊ</p>`
                         : `<div style="display: flex; flex-direction: column; gap: 8px;">
                             ${lessons.map((l, i) => renderLessonCardHTML(d.key, l, i, '')).join('')}
                            </div>`;
@@ -1835,10 +1835,10 @@
                             <div class="week-day-header">
                                 <div class="week-day-title">
                                     <span>${d.full}, ${d.dayNum} ${MONTHS_SHORT[d.dateObj.getMonth()]}</span>
-                                    ${d.isToday ? '<span class="badge-live">Сегодня</span>' : ''}
-                                    ${vac ? '<span class="vacation-status-pill current" style="font-size: 10px;">Каникулы</span>' : ''}
+                                    ${d.isToday ? '<span class="badge-live">РЎРµРіРѕРґРЅСЏ</span>' : ''}
+                                    ${vac ? '<span class="vacation-status-pill current" style="font-size: 10px;">РљР°РЅРёРєСѓР»С‹</span>' : ''}
                                 </div>
-                                <button type="button" class="btn-reset-link" style="color: var(--accent-blue);" data-add-day="${d.key}">+ Урок</button>
+                                <button type="button" class="btn-reset-link" style="color: var(--accent-blue);" data-add-day="${d.key}">+ РЈСЂРѕРє</button>
                             </div>
                             ${bodyHTML}
                         </div>
@@ -1852,7 +1852,7 @@
                     btn.addEventListener('click', () => openLessonModal(btn.dataset.addDay, -1));
                 });
 
-                updateFooterText(now, `За неделю: ${totalLessons} ур. • С ДЗ: ${totalHw}`);
+                updateFooterText(now, `Р—Р° РЅРµРґРµР»СЋ: ${totalLessons} СѓСЂ. вЂў РЎ Р”Р—: ${totalHw}`);
             }
 
             function renderVacationsView(now) {
@@ -1862,9 +1862,9 @@
 
                 const summaryHeader = nextVac
                     ? `<div class="vacation-card is-current" style="margin-bottom: 2px;">
-                        <div class="vacation-name" style="color: #34D399;">До ближайших каникул: ${declensionDays(nextVac.daysUntil)}</div>
+                        <div class="vacation-name" style="color: #34D399;">Р”Рѕ Р±Р»РёР¶Р°Р№С€РёС… РєР°РЅРёРєСѓР»: ${declensionDays(nextVac.daysUntil)}</div>
                         <div class="vacation-card-footer">
-                            <span>${escapeHTML(nextVac.name)} (${formatRuDate(parseLocalYMD(nextVac.start))} — ${formatRuDate(parseLocalYMD(nextVac.end))})</span>
+                            <span>${escapeHTML(nextVac.name)} (${formatRuDate(parseLocalYMD(nextVac.start))} вЂ” ${formatRuDate(parseLocalYMD(nextVac.end))})</span>
                         </div>
                        </div>`
                     : '';
@@ -1882,15 +1882,15 @@
 
                     if (todayStart > endT) {
                         pillClass = 'past';
-                        pillText = 'Прошли';
+                        pillText = 'РџСЂРѕС€Р»Рё';
                     } else if (todayStart >= startT && todayStart <= endT) {
                         pillClass = 'current';
-                        pillText = 'Идут сейчас';
+                        pillText = 'РРґСѓС‚ СЃРµР№С‡Р°СЃ';
                         cardClass += ' is-current';
                     } else {
                         const diff = Math.round((startT - todayStart) / 86400000);
                         pillClass = 'upcoming';
-                        pillText = `Через ${declensionDays(diff)}`;
+                        pillText = `Р§РµСЂРµР· ${declensionDays(diff)}`;
                     }
 
                     return `
@@ -1900,12 +1900,12 @@
                                 <span class="vacation-status-pill ${pillClass}">${pillText}</span>
                             </div>
                             <div class="vacation-dates">
-                                ${formatRuDate(startObj, true)} — ${formatRuDate(endObj, true)} (${declensionDays(daysCount)})
+                                ${formatRuDate(startObj, true)} вЂ” ${formatRuDate(endObj, true)} (${declensionDays(daysCount)})
                             </div>
                             <div class="vacation-card-footer">
-                                <span>${escapeHTML(vac.note || 'Учебный год 2026–2027')}</span>
+                                <span>${escapeHTML(vac.note || 'РЈС‡РµР±РЅС‹Р№ РіРѕРґ 2026вЂ“2027')}</span>
                                 <button type="button" class="btn-reset-link" style="color: var(--accent-blue);" data-edit-vac="${idx}">
-                                    Изменить даты
+                                    РР·РјРµРЅРёС‚СЊ РґР°С‚С‹
                                 </button>
                             </div>
                         </article>
@@ -1921,7 +1921,7 @@
                     });
                 });
 
-                updateFooterText(now, 'График каникул 2026–2027');
+                updateFooterText(now, 'Р“СЂР°С„РёРє РєР°РЅРёРєСѓР» 2026вЂ“2027');
             }
 
             function updateFooterText(now, primaryLabel) {
@@ -1929,10 +1929,10 @@
             }
 
             /* =========================================================================
-               7. ИНТЕРАКТИВНЫЕ СОБЫТИЯ И МОДАЛЬНЫЕ ОКНА
+               7. РРќРўР•Р РђРљРўРР’РќР«Р• РЎРћР‘Р«РўРРЇ Р РњРћР”РђР›Р¬РќР«Р• РћРљРќРђ
                ========================================================================= */
             function bindLessonCardEvents(container) {
-                // Мгновенное переключение пилюли ДЗ
+                // РњРіРЅРѕРІРµРЅРЅРѕРµ РїРµСЂРµРєР»СЋС‡РµРЅРёРµ РїРёР»СЋР»Рё Р”Р—
                 container.querySelectorAll('[data-hw-toggle="1"]').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -1944,11 +1944,11 @@
                         lesson.hasHw = !lesson.hasHw;
                         saveState();
                         renderAll();
-                        showToast(lesson.hasHw ? 'Отметка «ДЗ» включена' : 'Отметка «ДЗ» снята');
+                        showToast(lesson.hasHw ? 'РћС‚РјРµС‚РєР° В«Р”Р—В» РІРєР»СЋС‡РµРЅР°' : 'РћС‚РјРµС‚РєР° В«Р”Р—В» СЃРЅСЏС‚Р°');
                     });
                 });
 
-                // Клик по карточке урока -> модальное окно редактирования
+                // РљР»РёРє РїРѕ РєР°СЂС‚РѕС‡РєРµ СѓСЂРѕРєР° -> РјРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ СЂРµРґР°РєС‚РёСЂРѕРІР°РЅРёСЏ
                 container.querySelectorAll('.lesson-card').forEach(card => {
                     card.addEventListener('click', () => {
                         const dayKey = card.dataset.day;
@@ -1958,7 +1958,7 @@
                 });
             }
 
-            // Модальное окно урока
+            // РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ СѓСЂРѕРєР°
             function openLessonModal(dayKey, idx) {
                 const modal = document.getElementById('lessonModal');
                 const titleEl = document.getElementById('lessonModalTitle');
@@ -1979,7 +1979,7 @@
                         defStart = fmt(nextS);
                         defEnd = fmt(nextE);
                     }
-                    titleEl.textContent = `Новый урок • ${DAY_META[dayKey].full}`;
+                    titleEl.textContent = `РќРѕРІС‹Р№ СѓСЂРѕРє вЂў ${DAY_META[dayKey].full}`;
                     document.getElementById('inputSubject').value = '';
                     document.getElementById('inputStart').value = defStart;
                     document.getElementById('inputEnd').value = defEnd;
@@ -1988,7 +1988,7 @@
                     delBtn.classList.add('hidden');
                 } else {
                     const lesson = appData.lessons[dayKey][idx];
-                    titleEl.textContent = `Урок и ДЗ • ${DAY_META[dayKey].full}`;
+                    titleEl.textContent = `РЈСЂРѕРє Рё Р”Р— вЂў ${DAY_META[dayKey].full}`;
                     document.getElementById('inputSubject').value = lesson.subject;
                     document.getElementById('inputStart').value = lesson.start;
                     document.getElementById('inputEnd').value = lesson.end;
@@ -2019,13 +2019,13 @@
                 const updatedLesson = { start, end, subject, hasHw, hwText };
                 if (idx === -1) {
                     appData.lessons[dayKey].push(updatedLesson);
-                    showToast('Урок добавлен');
+                    showToast('РЈСЂРѕРє РґРѕР±Р°РІР»РµРЅ');
                 } else {
                     appData.lessons[dayKey][idx] = updatedLesson;
-                    showToast('Изменения сохранены');
+                    showToast('РР·РјРµРЅРµРЅРёСЏ СЃРѕС…СЂР°РЅРµРЅС‹');
                 }
 
-                // Сортируем уроки дня по времени начала
+                // РЎРѕСЂС‚РёСЂСѓРµРј СѓСЂРѕРєРё РґРЅСЏ РїРѕ РІСЂРµРјРµРЅРё РЅР°С‡Р°Р»Р°
                 appData.lessons[dayKey].sort((a, b) => parseTimeToMinutes(a.start) - parseTimeToMinutes(b.start));
 
                 saveState();
@@ -2043,7 +2043,7 @@
                     closeLessonModal();
                     renderAll();
                     updateLiveStatusBar(new Date());
-                    showToast('Урок удалён');
+                    showToast('РЈСЂРѕРє СѓРґР°Р»С‘РЅ');
                 }
             });
 
@@ -2053,7 +2053,7 @@
                 if (e.target.id === 'lessonModal') closeLessonModal();
             });
 
-            // Модальное окно каникул
+            // РњРѕРґР°Р»СЊРЅРѕРµ РѕРєРЅРѕ РєР°РЅРёРєСѓР»
             function openVacationModal(idx) {
                 const vac = appData.vacations[idx];
                 if (!vac) return;
@@ -2077,7 +2077,7 @@
 
                 if (!name || !start || !end) return;
                 if (parseLocalYMD(end).getTime() < parseLocalYMD(start).getTime()) {
-                    showToast('Дата окончания не может быть раньше начала');
+                    showToast('Р”Р°С‚Р° РѕРєРѕРЅС‡Р°РЅРёСЏ РЅРµ РјРѕР¶РµС‚ Р±С‹С‚СЊ СЂР°РЅСЊС€Рµ РЅР°С‡Р°Р»Р°');
                     return;
                 }
 
@@ -2089,7 +2089,7 @@
                 closeVacationModal();
                 renderAll();
                 updateLiveStatusBar(new Date());
-                showToast('Даты каникул обновлены');
+                showToast('Р”Р°С‚С‹ РєР°РЅРёРєСѓР» РѕР±РЅРѕРІР»РµРЅС‹');
             });
 
             document.getElementById('btnCloseVacationModal').addEventListener('click', closeVacationModal);
@@ -2098,7 +2098,7 @@
                 if (e.target.id === 'vacationModal') closeVacationModal();
             });
 
-            // Переключатель режимов (День / Неделя / Каникулы)
+            // РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ СЂРµР¶РёРјРѕРІ (Р”РµРЅСЊ / РќРµРґРµР»СЏ / РљР°РЅРёРєСѓР»С‹)
             document.querySelectorAll('.mode-tab').forEach(tab => {
                 tab.addEventListener('click', () => {
                     activeView = tab.dataset.view;
@@ -2106,7 +2106,7 @@
                 });
             });
 
-            // Переключатель недель (Эта неделя / След. неделя)
+            // РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ РЅРµРґРµР»СЊ (Р­С‚Р° РЅРµРґРµР»СЏ / РЎР»РµРґ. РЅРµРґРµР»СЏ)
             document.getElementById('btnThisWeek').addEventListener('click', () => {
                 weekOffset = 0;
                 showLessonsDuringVacation = false;
@@ -2119,7 +2119,7 @@
                 renderAll();
             });
 
-            // Кнопка "Сегодня"
+            // РљРЅРѕРїРєР° "РЎРµРіРѕРґРЅСЏ"
             document.getElementById('btnGoToday').addEventListener('click', () => {
                 const now = new Date();
                 weekOffset = 0;
@@ -2127,40 +2127,40 @@
                 activeView = 'day';
                 showLessonsDuringVacation = false;
                 renderAll();
-                showToast('Открыто расписание на сегодня');
+                showToast('РћС‚РєСЂС‹С‚Рѕ СЂР°СЃРїРёСЃР°РЅРёРµ РЅР° СЃРµРіРѕРґРЅСЏ');
             });
 
-            // Кнопка "Посмотреть уроки всё равно" во время каникул
+            // РљРЅРѕРїРєР° "РџРѕСЃРјРѕС‚СЂРµС‚СЊ СѓСЂРѕРєРё РІСЃС‘ СЂР°РІРЅРѕ" РІРѕ РІСЂРµРјСЏ РєР°РЅРёРєСѓР»
             document.getElementById('btnToggleShowLessonsOnVacation').addEventListener('click', () => {
                 showLessonsDuringVacation = !showLessonsDuringVacation;
                 renderAll();
             });
 
-            // Подтверждение сброса в 2 клика без window.confirm()
+            // РџРѕРґС‚РІРµСЂР¶РґРµРЅРёРµ СЃР±СЂРѕСЃР° РІ 2 РєР»РёРєР° Р±РµР· window.confirm()
             const btnResetAll = document.getElementById('btnResetAll');
             btnResetAll.addEventListener('click', () => {
                 if (!btnResetAll.classList.contains('confirm-armed')) {
                     btnResetAll.classList.add('confirm-armed');
-                    btnResetAll.textContent = 'Точно сбросить?';
+                    btnResetAll.textContent = 'РўРѕС‡РЅРѕ СЃР±СЂРѕСЃРёС‚СЊ?';
                     clearTimeout(resetConfirmTimer);
                     resetConfirmTimer = setTimeout(() => {
                         btnResetAll.classList.remove('confirm-armed');
-                        btnResetAll.textContent = 'Сбросить всё';
+                        btnResetAll.textContent = 'РЎР±СЂРѕСЃРёС‚СЊ РІСЃС‘';
                     }, 3500);
                 } else {
                     clearTimeout(resetConfirmTimer);
                     btnResetAll.classList.remove('confirm-armed');
-                    btnResetAll.textContent = 'Сбросить всё';
+                    btnResetAll.textContent = 'РЎР±СЂРѕСЃРёС‚СЊ РІСЃС‘';
 
                     appData = cloneDefaultState();
                     saveState();
                     renderAll();
                     updateLiveStatusBar(new Date());
-                    showToast('Все данные сброшены к исходным');
+                    showToast('Р’СЃРµ РґР°РЅРЅС‹Рµ СЃР±СЂРѕС€РµРЅС‹ Рє РёСЃС…РѕРґРЅС‹Рј');
                 }
             });
 
-            // Всплывающие уведомления
+            // Р’СЃРїР»С‹РІР°СЋС‰РёРµ СѓРІРµРґРѕРјР»РµРЅРёСЏ
             let toastTimer = null;
             function showToast(text) {
                 const el = document.getElementById('toastMsg');
@@ -2173,7 +2173,7 @@
             }
 
             /* =========================================================================
-               8. ЗАПУСК И ЕЖЕСЕКУНДНАЯ АВТОСИНХРОНИЗАЦИЯ ПОЛНОЧИ И ТАЙМЕРА
+               8. Р—РђРџРЈРЎРљ Р Р•Р–Р•РЎР•РљРЈРќР”РќРђРЇ РђР’РўРћРЎРРќРҐР РћРќРР—РђР¦РРЇ РџРћР›РќРћР§Р Р РўРђР™РњР•Р Рђ
                ========================================================================= */
             renderAll();
             updateLiveStatusBar(new Date());
@@ -2182,7 +2182,7 @@
                 const now = new Date();
                 const latestYMD = formatLocalYMD(now);
 
-                // Автоматическое обновление при наступлении полночи / смене суток
+                // РђРІС‚РѕРјР°С‚РёС‡РµСЃРєРѕРµ РѕР±РЅРѕРІР»РµРЅРёРµ РїСЂРё РЅР°СЃС‚СѓРїР»РµРЅРёРё РїРѕР»РЅРѕС‡Рё / СЃРјРµРЅРµ СЃСѓС‚РѕРє
                 if (latestYMD !== currentTodayYMD) {
                     currentTodayYMD = latestYMD;
                     weekOffset = 0;
